@@ -1,0 +1,60 @@
+{
+  "childTopKs": [
+    1,
+    3,
+    5,
+    10,
+    30
+  ],
+  "finalTopK": 4,
+  "strategies": [
+    {
+      "chunking": "flat",
+      "contextPrefix": false,
+      "id": "flat-vector",
+      "name": "扁平分块 · 纯向量",
+      "retrieval": "vector",
+      "threshold": null
+    },
+    {
+      "chunking": "flat",
+      "contextPrefix": false,
+      "id": "flat-hybrid",
+      "name": "扁平分块 · 混合检索",
+      "retrieval": "hybrid",
+      "threshold": null
+    },
+    {
+      "chunking": "parent-child",
+      "contextPrefix": false,
+      "id": "parent-child-vector",
+      "name": "父子分块 · 纯向量",
+      "retrieval": "vector",
+      "threshold": null
+    },
+    {
+      "chunking": "parent-child",
+      "contextPrefix": false,
+      "id": "parent-child-hybrid",
+      "name": "父子分块 · 混合检索",
+      "retrieval": "hybrid",
+      "threshold": null
+    },
+    {
+      "chunking": "parent-child",
+      "contextPrefix": true,
+      "id": "parent-child-hybrid-prefix",
+      "name": "父子分块 · 混合检索 · 上下文前缀",
+      "retrieval": "hybrid",
+      "threshold": null
+    },
+    {
+      "chunking": "parent-child",
+      "contextPrefix": true,
+      "id": "parent-child-hybrid-prefix-threshold",
+      "name": "父子分块 · 混合检索 · 上下文前缀 · 相关性阈值",
+      "retrieval": "hybrid",
+      "threshold": 0.3
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+# 依赖与构建产物
+node_modules/
+dist/
+
+# 评测输出
+report/
+report-demo/
+
+# 环境变量（可能含接口密钥，切勿提交）
+.env
+.env.local
+
+# 系统与编辑器
+.DS_Store
+*.log

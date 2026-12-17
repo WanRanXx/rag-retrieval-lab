@@ -1,0 +1,38 @@
+{
+  "bin": {
+    "rag-lab": "dist/cli.js"
+  },
+  "description": "RAG 检索质量实验室：用标注问题集对比分块与检索策略，输出召回、排名、无答案误报与失败案例报告",
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "tsx": "^4.23.16",
+    "typescript": "^5.9.3"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "files": [
+    "dist",
+    "examples",
+    "README.md"
+  ],
+  "keywords": [
+    "rag",
+    "retrieval",
+    "evaluation",
+    "chunking",
+    "bm25"
+  ],
+  "main": "dist/index.js",
+  "name": "rag-retrieval-lab",
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "demo": "tsx src/cli.ts demo",
+    "eval": "tsx src/cli.ts eval",
+    "test": "tsx --test test/*.test.ts",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "type": "module",
+  "types": "dist/index.d.ts",
+  "version": "0.1.0"
+}
