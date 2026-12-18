@@ -23,6 +23,7 @@
     "chunking",
     "bm25"
   ],
+  "license": "MIT",
   "main": "dist/index.js",
   "name": "rag-retrieval-lab",
   "scripts": {
